@@ -87,8 +87,6 @@ I enjoy experimenting, questioning assumptions, understanding trade-offs, and tu
 
 ### GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iamkiran2210&show_icons=true&hide_border=true&theme=transparent)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iamkiran2210&layout=compact&hide_border=true&theme=transparent)
 
 ---
