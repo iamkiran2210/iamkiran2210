@@ -27,6 +27,7 @@ I believe the best way to learn engineering is to build things, break them, unde
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI / Machine Learning**
+
 ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pydantic AI](https://img.shields.io/badge/Pydantic_AI-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![DSPy](https://img.shields.io/badge/DSPy-333333?style=flat-square)
