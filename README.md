@@ -54,7 +54,7 @@ A few projects that represent what I enjoy building.
 | Project | Description |
 |---|---|
 | [Job Sentry](https://github.com/iamkiran2210/Job-Sentry) | AI-powered recruitment intelligence and candidate evaluation platform using multi-agent workflows. |
-| [VedAI](https://github.com/iamkiran2210/Jvedai) | AI-powered recruitment intelligent learning platform. |
+| [VedAI](https://github.com/iamkiran2210/vedai) | AI-powered recruitment intelligent learning platform. |
 | [Research Agent](https://github.com/iamkiran2210/Research_Agent) | Multi-agent system for automated research, analysis, and report generation. |
 | [Data Science Portfolio](https://github.com/iamkiran2210/Data-Science-Portfolio) | Experiments and projects exploring machine learning and data science. |
 | [Shortly](https://github.com/iamkiran2210/URL-Shortener) | URL shortener built with FastAPI, Redis, Base62, and PostgreSQL. |
