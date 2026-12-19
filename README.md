@@ -27,8 +27,6 @@ I believe the best way to learn engineering is to build things, break them, unde
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI / Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pydantic AI](https://img.shields.io/badge/Pydantic_AI-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![DSPy](https://img.shields.io/badge/DSPy-333333?style=flat-square)
@@ -41,10 +39,8 @@ I believe the best way to learn engineering is to build things, break them, unde
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**Frontend & Development**
+**Development**
 
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
@@ -57,6 +53,7 @@ A few projects that represent what I enjoy building.
 | Project | Description |
 |---|---|
 | [Job Sentry](https://github.com/iamkiran2210/Job-Sentry) | AI-powered recruitment intelligence and candidate evaluation platform using multi-agent workflows. |
+| [VedAI](https://github.com/iamkiran2210/Jvedai) | AI-powered recruitment intelligent learning platform. |
 | [Research Agent](https://github.com/iamkiran2210/Research_Agent) | Multi-agent system for automated research, analysis, and report generation. |
 | [Data Science Portfolio](https://github.com/iamkiran2210/Data-Science-Portfolio) | Experiments and projects exploring machine learning and data science. |
 | [Shortly](https://github.com/iamkiran2210/URL-Shortener) | URL shortener built with FastAPI, Redis, Base62, and PostgreSQL. |
