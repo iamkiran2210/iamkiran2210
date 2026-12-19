@@ -92,7 +92,7 @@ I enjoy experimenting, questioning assumptions, understanding trade-offs, and tu
 ### Connect
 
 - GitHub: [@iamkiran2210](https://github.com/iamkiran2210)
-- Email: [Contact me](mailto:challakiranbabu@gmail.com)
+- Email: [Contact me](mailto:kiranbabuchalla21@gmail.com)
 
 ---
 
